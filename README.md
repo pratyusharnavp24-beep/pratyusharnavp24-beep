@@ -26,6 +26,7 @@ Tools & Platforms
 🏆 Experience
  
  🔹 Google Cybersecurity Professional Certificate — Coursera
+ 
  🔹 Google AI Professional Certificate — Coursera
 
 📌 What I'm Up To
